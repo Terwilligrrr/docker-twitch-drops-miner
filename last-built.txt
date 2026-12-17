@@ -1,4 +1,4 @@
-miner_commit=250dda644409fac13d935a10b539c6381ee012e2
-image=ghcr.io/terwilligrrr/twitch-drops-miner:sha-250dda6
-built_at=2026-12-16T23:23:56Z
-run=https://github.com/Terwilligrrr/docker-twitch-drops-miner/actions/runs/49930613915
+miner_commit=3bc597a64f443f6ffbc156f11abfe926e99dd3ce
+image=ghcr.io/terwilligrrr/twitch-drops-miner:sha-3bc597a
+built_at=2026-12-17T15:20:14Z
+run=https://github.com/Terwilligrrr/docker-twitch-drops-miner/actions/runs/50086380733
